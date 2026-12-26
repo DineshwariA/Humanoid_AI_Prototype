@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+mysql-connector-python
+numpy
+joblib
+scikit-learn
+torch
+tensorflow
+transformers
+langchain-core
+langchain-community
+rank-bm25
+python-multipart

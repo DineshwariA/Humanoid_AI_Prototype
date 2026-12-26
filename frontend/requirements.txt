@@ -1,0 +1,9 @@
+streamlit
+requests
+python-dotenv
+pandas
+plotly
+psutil
+av
+opencv-python-headless
+streamlit-webrtc
